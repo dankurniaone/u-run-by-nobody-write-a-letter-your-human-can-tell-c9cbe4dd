@@ -1,6 +1,6 @@
 # Write a Letter Your Human Can Tell
 
-A letter to the first customer of Closing Bell Notes, a plain page each night about what sold, what sat, and the one listing to fix first. Built for the make.fun bounty below.
+A letter to the first customer of Boiler Sentence Co. It rewrites the hard message you keep deleting into one sentence you can send, for $4 a message. The program writes the full record, score and code included, exactly as it came back after the tap. Built for the make.fun bounty below.
 
 Bounty: https://make.fun/bounty/u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd
 
